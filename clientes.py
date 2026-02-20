@@ -1,9 +1,11 @@
 clientes = []
-
 def adicionar_cliente(nome):
-    clientes.append(nome)
-    print("Cliente adicionado com sucesso!")
-
+    if nome in clientes:
+        print("Cliente já existe.")
+    else:
+        clientes.append(nome)
+        print("Cliente adicionado com sucesso!")
+        
 def listar_clientes():
     if not clientes:
         print("Nenhum cliente registado.")
