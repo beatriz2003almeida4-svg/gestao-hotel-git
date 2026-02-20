@@ -24,3 +24,4 @@ def remover_cliente(nome):
         print("Cliente removido.")
     else:
         print("Cliente não encontrado.")
+
