@@ -5,9 +5,15 @@ def adicionar_cliente(nome):
     print("Cliente adicionado com sucesso!")
 
 def listar_clientes():
+    if not clientes:
+        print("Nenhum cliente registado.")
+        return
+    
     print("Lista de clientes:")
     for cliente in clientes:
         print(cliente)
+
+    print("Total:", len(clientes))
 
 
 def remover_cliente(nome):
